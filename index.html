@@ -4,7 +4,24 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="description" content="Waliul Islam Muin — developer building web tools, interactive 3D experiences, and AI skills, prompts, and resources." />
+<meta name="description" content="Waliul Islam Muin — developer who builds web tools and interactive 3D experiences, and shares AI agent skills, prompts, automation workflows, and build resources." />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://waliul.tech/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Waliul Islam Muin" />
+<meta property="og:title" content="Waliul Islam Muin — Developer · AI Skills, Prompts &amp; Resources" />
+<meta property="og:description" content="Web tools, interactive 3D, and shared AI agent skills, prompts, and automation workflows — built and documented by Waliul Islam Muin." />
+<meta property="og:url" content="https://waliul.tech/" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Waliul Islam Muin — Developer · AI Skills, Prompts &amp; Resources" />
+<meta name="twitter:description" content="Web tools, interactive 3D, and shared AI agent skills, prompts, and automation workflows." />
+<meta name="twitter:site" content="@waliul001" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Person","@id":"https://waliul.tech/#person","name":"MD Waliul Islam Muin","url":"https://waliul.tech/","email":"mailto:waliulislammoin@gmail.com","jobTitle":"Developer","address":{"@type":"PostalAddress","addressLocality":"Dhaka","addressCountry":"BD"},"sameAs":["https://github.com/waliulislammoin","https://x.com/waliul001"],"knowsAbout":["Web development","Three.js","Interactive 3D","AI agent skills","Prompt design","Automation workflows"]},
+ {"@type":"WebSite","@id":"https://waliul.tech/#website","url":"https://waliul.tech/","name":"Waliul Islam Muin","description":"Projects, AI agent skills, prompts, automation workflows, and build resources by developer Waliul Islam Muin.","author":{"@id":"https://waliul.tech/#person"}}
+]}
+</script>
 <link rel="icon" href="data:," />
 <title>Waliul Islam Muin — Developer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -663,8 +680,67 @@
     #glow{display:none}
   }
 
+  /* ---------- resources / newsletter / search (review fixes) ---------- */
+  .stat a{display:block;text-decoration:none;color:inherit;border-radius:10px}
+  .stat a:hover .lbl{color:var(--teal-deep);text-decoration:underline;text-underline-offset:3px}
+  .news-band{border-bottom:1px solid var(--line);background:var(--surface)}
+  .news-in{display:grid;grid-template-columns:1.15fr 1fr;gap:28px;align-items:center;padding-top:30px;padding-bottom:30px}
+  .news-in h2{margin:0;font-size:1.35rem;letter-spacing:-.02em}
+  .news-in h2 .accent{font-family:"Newsreader",Georgia,serif;font-style:italic;font-weight:600;color:var(--teal)}
+  .news-in p{margin:6px 0 0;color:var(--ink-2);font-size:.95rem;max-width:34rem}
+  .news-form{display:flex;gap:10px;flex-wrap:wrap}
+  .news-form input{flex:1 1 210px;min-height:50px;border:1px solid var(--line);border-radius:999px;
+    padding:12px 20px;font:inherit;font-size:.97rem;background:var(--bg);color:var(--ink)}
+  .news-form input:focus{outline:3px solid var(--amber);outline-offset:2px;border-color:var(--teal)}
+  .news-note{font-size:.83rem;color:var(--ink-3);margin-top:9px}
+  .news-note button{background:none;border:0;padding:4px 2px;font:inherit;font-weight:700;color:var(--teal-deep);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+  .search-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:26px}
+  .search-box{position:relative;flex:1 1 280px;max-width:520px}
+  .search-box svg{position:absolute;left:17px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--ink-3);pointer-events:none}
+  .search-box input{width:100%;min-height:50px;border:1px solid var(--line);border-radius:999px;
+    padding:12px 20px 12px 46px;font:inherit;font-size:.97rem;background:var(--surface);color:var(--ink)}
+  .search-box input:focus{outline:3px solid var(--amber);outline-offset:2px;border-color:var(--teal)}
+  .search-count{font-size:.9rem;color:var(--ink-2);font-weight:600}
+  .res-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:20px}
+  .res-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;position:relative;overflow:hidden;transition:border-color .25s ease,box-shadow .3s ease,transform .28s ease}
+  .res-card:hover{border-color:var(--teal);box-shadow:var(--shadow)}
+  .res-card[hidden]{display:none}
+  .res-card.featured{grid-column:1/-1;background:linear-gradient(120deg,var(--teal-soft),var(--surface) 62%);border-color:color-mix(in srgb,var(--teal) 45%,var(--line))}
+  .res-top{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+  .res-cat{font-family:"JetBrains Mono",monospace;font-size:.76rem;font-weight:600;color:var(--teal-deep);letter-spacing:.04em}
+  .res-status{background:var(--amber-soft);border-radius:999px;padding:3px 12px;font-size:.79rem;font-weight:700;color:var(--ink)}
+  .res-card h3{margin:10px 0 8px;font-size:1.22rem;letter-spacing:-.015em}
+  .res-card.featured h3{font-size:1.5rem}
+  .res-card p{margin:0;color:var(--ink-2);font-size:.96rem}
+  .res-contains{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:7px}
+  .res-contains li{position:relative;padding-left:22px;color:var(--ink-2);font-size:.93rem}
+  .res-contains li::before{content:"";position:absolute;left:2px;top:.5em;width:7px;height:7px;border-radius:50%;background:var(--amber)}
+  .res-foot{margin-top:auto;padding-top:20px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+  .res-format{font-size:.84rem;color:var(--ink-3);font-weight:700}
+  .res-cta{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:10px 20px;border-radius:999px;
+    background:var(--teal);color:#fff;font-weight:700;font-size:.92rem;text-decoration:none}
+  @media (prefers-color-scheme:dark){.res-cta{color:#06231f}}
+  .res-cta:hover{background:var(--teal-deep)}
+  .res-cta.ghost{background:var(--surface);color:var(--teal-deep);border:1px solid var(--line)}
+  .empty-state{display:none;margin-top:20px;border:1px dashed var(--line);border-radius:var(--radius);
+    padding:28px;text-align:center;color:var(--ink-2);background:var(--surface)}
+  .empty-state.show{display:block}
+  .used-in{margin:16px 0 0;padding-top:14px;border-top:1px solid var(--line);font-size:.86rem;color:var(--ink-3)}
+  .used-in strong{color:var(--teal-deep)}
+  .proof-line{margin-top:14px;font-size:.94rem;color:var(--ink-2)}
+  .proof-line a{font-weight:700;color:var(--teal-deep)}
+  html.anim .res-card,html.anim .news-in>*{opacity:0;transform:perspective(950px) translateY(38px) rotateX(11deg);transform-origin:50% 100%;
+    transition:opacity .75s ease var(--d,0ms),transform .75s cubic-bezier(.22,1,.36,1) var(--d,0ms),border-color .25s ease,box-shadow .3s ease}
+  html.anim .res-card.in,html.anim .news-in>.in{opacity:1;transform:none}
+  @media (max-width:900px){.news-in{grid-template-columns:1fr}}
+  @media (max-width:700px){.res-grid{grid-template-columns:1fr}.res-card.featured h3{font-size:1.3rem}}
+  @media (max-width:640px){nav.mobile-nav a{font-size:.8rem;padding:11px 2px}}
+  @media (prefers-reduced-motion:reduce){html.anim .res-card,html.anim .news-in>*{opacity:1!important;transform:none!important}}
+  /* interactive containers are never hidden behind scroll-reveal */
+  html.anim .stat,html.anim .filters,html.anim .news-in>*,html.anim .res-card,html.anim .proj{opacity:1!important;transform:none!important}
+
   @media print{
-    header.bar,.filters,.hero-actions,.contact-actions,.toast,#progress,#glow,#toTop,.ticker,.orb,.caret{display:none!important}
+    header.bar,.filters,.hero-actions,.contact-actions,.toast,#progress,#glow,#toTop,.ticker,.orb,.caret,.news-band,.search-row{display:none!important}
     html.anim .sec-head,html.anim .sec-sub,html.anim .about-grid>*,html.anim .t-row,html.anim .focus,
     html.anim .proj,html.anim .skill-group,html.anim .stat,html.anim .contact-card,html.anim .foot-in{opacity:1!important;transform:none!important}
     body{background:#fff}
@@ -683,7 +759,7 @@
     <a class="brand" href="#top"><span class="dot" aria-hidden="true"></span>Waliul Islam Muin</a>
     <nav class="main" aria-label="Sections">
       <a href="#about">About</a>
-      <a href="#focus">Build</a>
+      <a href="#resources">Resources</a>
       <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
@@ -692,7 +768,7 @@
   </div>
   <nav class="mobile-nav" aria-label="Sections">
     <a href="#about">About</a>
-    <a href="#focus">Build</a>
+    <a href="#resources">Resources</a>
     <a href="#projects">Projects</a>
     <a href="#skills">Skills</a>
     <a href="#contact">Contact</a>
@@ -707,19 +783,16 @@
     <div class="orb o2" aria-hidden="true"></div>
     <div class="wrap hero-in">
       <div>
-        <span class="status"><span class="pulse" aria-hidden="true"></span>Building &amp; sharing — projects, AI skills, prompts</span>
+        <span class="status"><span class="pulse" aria-hidden="true"></span>Building in public — AI skills, prompts &amp; resources</span>
         <h1>MD Waliul<br>Islam <span class="accent">Muin</span></h1>
         <p class="role">Developer · <span id="typed">Builder of web &amp; 3D tools</span><span class="caret" aria-hidden="true"></span></p>
-        <p class="lede">I build practical <strong>web tools</strong>, interactive <strong>3D experiences</strong>, and <strong>AI-assisted products</strong> — and share the projects, skills, prompts, and ideas behind them here.</p>
+        <p class="lede">I’m a developer who builds practical <strong>web tools</strong> and interactive <strong>3D experiences</strong> — and shares the <strong>AI agent skills, prompts, automation workflows, and resources</strong> behind them, so other builders can reuse what works.</p>
         <div class="hero-actions">
-          <a class="btn primary" href="#projects">
+          <a class="btn primary" href="#resources">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            See my work
+            Browse resources
           </a>
-          <button class="btn ghost" type="button" id="copyEmailBtn">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-            Copy email
-          </button>
+          <a class="btn ghost" href="#projects">View projects</a>
         </div>
         <div class="hero-links">
           <a href="https://github.com/waliulislammoin" target="_blank" rel="noopener">
@@ -780,10 +853,10 @@
   <!-- STATS -->
   <div class="stats">
     <div class="wrap stats-in">
-      <div class="stat"><div class="num"><span data-count="6">6</span><em>+</em></div><div class="lbl">Products &amp; tools shipped</div></div>
-      <div class="stat"><div class="num"><span data-count="60">60</span></div><div class="lbl">Layouts in CV Maker Pro</div></div>
-      <div class="stat"><div class="num">2,277</div><div class="lbl">Quiz questions with explanations</div></div>
-      <div class="stat"><div class="num"><span data-count="3">3</span></div><div class="lbl">Build areas — web, 3D, AI</div></div>
+      <div class="stat"><a href="#projects"><div class="num"><span data-count="6">6</span><em>+</em></div><div class="lbl">Products &amp; tools shipped →</div></a></div>
+      <div class="stat"><a href="https://cvmakerpro.pages.dev/" target="_blank" rel="noopener"><div class="num"><span data-count="60">60</span></div><div class="lbl">Layouts in CV Maker Pro (live) ↗</div></a></div>
+      <div class="stat"><a href="#projects"><div class="num">2,277</div><div class="lbl">Quiz questions with explanations →</div></a></div>
+      <div class="stat"><a href="#focus"><div class="num"><span data-count="3">3</span></div><div class="lbl">Build areas — web, 3D, AI →</div></a></div>
     </div>
   </div>
 
@@ -792,6 +865,24 @@
     <div class="ticker-track">
       <div class="ticker-group"><span>Web Tools</span><i></i><span>Three.js</span><i></i><span>Interactive 3D</span><i></i><span>AI Skills</span><i></i><span>Prompts</span><i></i><span>Automation</span><i></i><span>Build Ideas</span><i></i><span>CV Maker Pro</span><i></i></div>
       <div class="ticker-group"><span>Web Tools</span><i></i><span>Three.js</span><i></i><span>Interactive 3D</span><i></i><span>AI Skills</span><i></i><span>Prompts</span><i></i><span>Automation</span><i></i><span>Build Ideas</span><i></i><span>CV Maker Pro</span><i></i></div>
+    </div>
+  </div>
+
+  <!-- NEWSLETTER -->
+  <div class="news-band" id="newsletter">
+    <div class="wrap news-in">
+      <div>
+        <h2>Get new resources <span class="accent">by email</span></h2>
+        <p>New AI skills, prompts, and build resources — sent when they’re ready, no spam. Subscribe opens your mail app with everything pre-filled; just press send.</p>
+      </div>
+      <div>
+        <form class="news-form" id="newsForm">
+          <label class="sr-only" for="newsEmail" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Your email address</label>
+          <input id="newsEmail" type="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+          <button class="btn primary" type="submit">Subscribe</button>
+        </form>
+        <p class="news-note">Prefer to write directly? <button type="button" id="copyEmailBtn">Copy my email</button> — waliulislammoin@gmail.com</p>
+      </div>
     </div>
   </div>
 
@@ -808,10 +899,81 @@
   </section>
 
 
+  <!-- RESOURCES -->
+  <section class="block" id="resources">
+    <div class="wrap">
+      <div class="sec-head"><span class="no">02</span><h2>Resources I <span class="accent">share</span></h2></div>
+      <p class="sec-sub">The reusable side of my builds: AI agent skills, prompts, automation workflows, and build ideas — tested in my own projects first. Search everything, or filter by category.</p>
+      <div class="search-row">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="siteSearch" type="search" placeholder="Search resources &amp; projects… (try “Three.js” or “prompts”)" aria-label="Search resources and projects" />
+        </div>
+        <span class="search-count" id="searchCount" role="status" aria-live="polite"></span>
+      </div>
+      <div class="filters" role="group" aria-label="Filter resources">
+        <button class="chip res-chip" type="button" data-res-filter="all" aria-pressed="true">All resources</button>
+        <button class="chip res-chip" type="button" data-res-filter="skills" aria-pressed="false">AI Agent Skills</button>
+        <button class="chip res-chip" type="button" data-res-filter="prompts" aria-pressed="false">Prompts</button>
+        <button class="chip res-chip" type="button" data-res-filter="automation" aria-pressed="false">Automation Workflows</button>
+        <button class="chip res-chip" type="button" data-res-filter="tutorials" aria-pressed="false">Tutorials &amp; Ideas</button>
+      </div>
+      <div class="res-grid" id="resGrid">
+        <article class="res-card featured" data-res-cat="skills">
+          <div class="res-top"><span class="res-cat">AI AGENT SKILLS · FEATURED</span><span class="res-status">Request access</span></div>
+          <h3>AI Skills Pack</h3>
+          <p>A curated pack of AI-assistant skills and workflows — collected from real builds, tested, and packaged so other builders can reuse them instead of starting from zero. The public download link is being finalised; request access and I’ll send it as soon as it’s live.</p>
+          <ul class="res-contains">
+            <li>Reusable agent skill files with setup notes</li>
+            <li>Workflow patterns from my own projects</li>
+            <li>Usage examples for each skill</li>
+          </ul>
+          <div class="res-foot">
+            <span class="res-format">Format: skill pack (files + guide)</span>
+            <a class="res-cta" href="mailto:waliulislammoin@gmail.com?subject=AI%20Skills%20Pack%20—%20request%20access&amp;body=Hi%20Waliul%2C%0A%0APlease%20send%20me%20the%20AI%20Skills%20Pack%20when%20the%20download%20is%20ready.%0A%0AThanks!">Request access</a>
+          </div>
+        </article>
+        <article class="res-card" data-res-cat="prompts">
+          <div class="res-top"><span class="res-cat">PROMPTS</span><span class="res-status">In packaging</span></div>
+          <h3>Prompt patterns that ship</h3>
+          <p>The prompt structures I actually use to plan, build, and review projects with AI assistants — written up with the reasoning behind each one.</p>
+          <ul class="res-contains"><li>Build-planning and review prompts</li><li>Before / after examples</li></ul>
+          <div class="res-foot"><span class="res-format">Format: prompt collection</span>
+            <a class="res-cta ghost" href="mailto:waliulislammoin@gmail.com?subject=Notify%20me%20—%20Prompt%20patterns&amp;body=Hi%20Waliul%2C%20please%20notify%20me%20when%20the%20prompt%20patterns%20collection%20is%20ready.">Get notified</a></div>
+        </article>
+        <article class="res-card" data-res-cat="automation">
+          <div class="res-top"><span class="res-cat">AUTOMATION WORKFLOWS</span><span class="res-status">In packaging</span></div>
+          <h3>n8n &amp; AI automation workflows</h3>
+          <p>Automation blueprints from my own stack — content pipelines, chatbots, and AI-assisted publishing — documented step by step.</p>
+          <ul class="res-contains"><li>Workflow diagrams + node settings</li><li>Setup checklist for each flow</li></ul>
+          <div class="res-foot"><span class="res-format">Format: workflow guides</span>
+            <a class="res-cta ghost" href="mailto:waliulislammoin@gmail.com?subject=Notify%20me%20—%20Automation%20workflows&amp;body=Hi%20Waliul%2C%20please%20notify%20me%20when%20the%20automation%20workflow%20guides%20are%20ready.">Get notified</a></div>
+        </article>
+        <article class="res-card" data-res-cat="tutorials">
+          <div class="res-top"><span class="res-cat">TUTORIALS &amp; IDEAS</span><span class="res-status">Ongoing</span></div>
+          <h3>Build logs &amp; 3D ideas</h3>
+          <p>How my interactive 3D and web tools were made — Three.js scene breakdowns, seat-POV camera tricks, and ideas worth stealing for your next build.</p>
+          <ul class="res-contains"><li>Scene and camera breakdowns</li><li>Reusable build ideas with notes</li></ul>
+          <div class="res-foot"><span class="res-format">Format: build-log notes</span>
+            <a class="res-cta ghost" href="mailto:waliulislammoin@gmail.com?subject=Notify%20me%20—%20Build%20logs%20%26%203D%20ideas&amp;body=Hi%20Waliul%2C%20please%20notify%20me%20about%20new%20build%20logs%20and%203D%20ideas.">Get notified</a></div>
+        </article>
+        <article class="res-card" data-res-cat="skills">
+          <div class="res-top"><span class="res-cat">AI AGENT SKILLS</span><span class="res-status">Ongoing</span></div>
+          <h3>Single-skill drops</h3>
+          <p>Individual agent skills released one at a time as they prove themselves in real work — smaller than the full pack, ready to drop into your setup.</p>
+          <ul class="res-contains"><li>One skill per release, with examples</li><li>Install and usage notes</li></ul>
+          <div class="res-foot"><span class="res-format">Format: individual skill files</span>
+            <a class="res-cta ghost" href="mailto:waliulislammoin@gmail.com?subject=Notify%20me%20—%20Single-skill%20drops&amp;body=Hi%20Waliul%2C%20please%20notify%20me%20about%20new%20single-skill%20drops.">Get notified</a></div>
+        </article>
+      </div>
+      <div class="empty-state" id="resEmpty">No resources match that search yet — try “skills”, “prompts”, or clear the search.</div>
+    </div>
+  </section>
+
   <!-- FOCUS -->
   <section class="block" id="focus">
     <div class="wrap">
-      <div class="sec-head"><span class="no">02</span><h2>What I <span class="accent">build</span></h2></div>
+      <div class="sec-head"><span class="no">03</span><h2>What I <span class="accent">build</span></h2></div>
       <p class="sec-sub">Three kinds of work I return to again and again — each one shipped, not just sketched.</p>
       <div class="focus-grid">
         <div class="focus">
@@ -836,8 +998,9 @@
   <!-- PROJECTS -->
   <section class="block" id="projects">
     <div class="wrap">
-      <div class="sec-head"><span class="no">03</span><h2>Selected <span class="accent">projects</span></h2></div>
-      <p class="sec-sub">A short list of things I’ve designed and shipped. Filter by kind:</p>
+      <div class="sec-head"><span class="no">04</span><h2>Selected <span class="accent">projects</span></h2></div>
+      <p class="sec-sub">A short list of things I’ve designed and shipped — each one is the proof behind the skills above. Filter by kind, or use the search in Resources.</p>
+      <p class="proof-line">Live proof: <a href="https://cvmakerpro.pages.dev/" target="_blank" rel="noopener">CV Maker Pro ↗</a> · Code &amp; profile: <a href="https://github.com/waliulislammoin" target="_blank" rel="noopener">github.com/waliulislammoin ↗</a></p>
       <div class="filters" role="group" aria-label="Filter projects">
         <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
         <button class="chip" type="button" data-filter="web" aria-pressed="false">Web tools</button>
@@ -887,13 +1050,14 @@
           <div class="foot"><span class="stack">AI tooling · Automation</span></div>
         </article>
       </div>
+      <div class="empty-state" id="projEmpty" style="margin-bottom:8px">No projects match that search — clear it to see everything again.</div>
     </div>
   </section>
 
   <!-- SKILLS -->
   <section class="block" id="skills">
     <div class="wrap">
-      <div class="sec-head"><span class="no">04</span><h2>Skills &amp; <span class="accent">tools</span></h2></div>
+      <div class="sec-head"><span class="no">05</span><h2>Skills &amp; <span class="accent">tools</span></h2></div>
       <div class="skill-groups">
         <div class="skill-group">
           <h3>Development</h3>
@@ -901,6 +1065,7 @@
             <li>JavaScript</li><li>HTML &amp; CSS</li><li>Three.js / WebGL</li>
             <li>Responsive design</li><li>Cloudflare Pages</li><li>Git &amp; GitHub</li>
           </ul>
+          <p class="used-in"><strong>Used in:</strong> CV Maker Pro · 3D Bus Seat Booking · this site</p>
         </div>
         <div class="skill-group">
           <h3>AI &amp; automation</h3>
@@ -908,6 +1073,7 @@
             <li>AI-assisted development</li><li>n8n workflows</li><li>Chatbots</li>
             <li>Browser OCR</li><li>Prompt design</li><li>Video tooling</li>
           </ul>
+          <p class="used-in"><strong>Used in:</strong> CV Maker Pro (on-device OCR) · AI Skills Pack</p>
         </div>
         <div class="skill-group">
           <h3>Sharing the work</h3>
@@ -915,6 +1081,7 @@
             <li>Technical writing</li><li>SEO</li><li>Blogging</li>
             <li>Video demos</li><li>Build logs</li><li>Documentation</li>
           </ul>
+          <p class="used-in"><strong>Used in:</strong> Resources above · ICT Exam Quiz Bank</p>
         </div>
       </div>
     </div>
@@ -929,7 +1096,7 @@
         <div class="contact-in">
           <div>
             <h2>Let’s build <span class="accent">something real.</span></h2>
-            <p>Have a project in mind, want to collaborate, or have a question about something I’ve shared here? Email is the fastest way to reach me.</p>
+            <p>Want to collaborate, request a resource, or ask about something I’ve shared here? Email is the fastest way to reach me.</p>
           </div>
           <div class="contact-actions">
             <a class="btn light" href="mailto:waliulislammoin@gmail.com">
@@ -951,6 +1118,7 @@
     <div>© <span id="year">2026</span> MD Waliul Islam Muin · Dhaka, Bangladesh</div>
     <div class="foot-links">
       <a href="#about">About</a>
+      <a href="#resources">Resources</a>
       <a href="#projects">Projects</a>
       <a href="https://github.com/waliulislammoin" target="_blank" rel="noopener">GitHub</a>
       <a href="mailto:waliulislammoin@gmail.com">Email</a>
@@ -985,7 +1153,7 @@
   } catch (e){ fail(); return; }
   if (!renderer){ fail(); return; }
 
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, window.innerWidth < 760 ? 1.25 : 1.5));
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = THREE.PCFShadowMap;
   if ("outputColorSpace" in renderer && THREE.SRGBColorSpace)
@@ -1518,12 +1686,71 @@
     });
   });
 
+  /* --- search across resources + projects (content stays in DOM) --- */
+  var searchInput = document.getElementById("siteSearch");
+  var searchCount = document.getElementById("searchCount");
+  var resCards = Array.prototype.slice.call(document.querySelectorAll("#resGrid .res-card"));
+  var resChips = Array.prototype.slice.call(document.querySelectorAll(".res-chip"));
+  var resFilter = "all";
+  function applySearch(){
+    var q = (searchInput.value || "").trim().toLowerCase();
+    var shownRes = 0, shownProj = 0;
+    resCards.forEach(function(card){
+      var okCat = resFilter === "all" || card.getAttribute("data-res-cat") === resFilter;
+      var okQ = !q || card.textContent.toLowerCase().indexOf(q) !== -1;
+      card.hidden = !(okCat && okQ);
+      if (!card.hidden) shownRes++;
+    });
+    cards.forEach(function(card){
+      var okQ = !q || card.textContent.toLowerCase().indexOf(q) !== -1;
+      if (q) card.hidden = !okQ;
+      if (!card.hidden) shownProj++;
+    });
+    if (!q){
+      var active = document.querySelector(".chip[data-filter][aria-pressed=\"true\"]");
+      var f = active ? active.getAttribute("data-filter") : "all";
+      shownProj = 0;
+      cards.forEach(function(card){
+        card.hidden = !(f === "all" || card.getAttribute("data-cat") === f);
+        if (!card.hidden) shownProj++;
+      });
+    }
+    document.getElementById("resEmpty").classList.toggle("show", shownRes === 0);
+    document.getElementById("projEmpty").classList.toggle("show", shownProj === 0);
+    searchCount.textContent = q
+      ? shownRes + " resource" + (shownRes === 1 ? "" : "s") + " · " + shownProj + " project" + (shownProj === 1 ? "" : "s") + " match"
+      : "";
+  }
+  if (searchInput) searchInput.addEventListener("input", applySearch);
+  resChips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      resFilter = chip.getAttribute("data-res-filter");
+      resChips.forEach(function(c){ c.setAttribute("aria-pressed", c === chip ? "true" : "false"); });
+      applySearch();
+    });
+  });
+
+  /* --- newsletter: honest mailto subscribe (no fake backend) --- */
+  var newsForm = document.getElementById("newsForm");
+  if (newsForm) newsForm.addEventListener("submit", function(e){
+    e.preventDefault();
+    var addr = document.getElementById("newsEmail").value.trim();
+    var subject = encodeURIComponent("Subscribe — Waliul's resources newsletter");
+    var body = encodeURIComponent("Hi Waliul,\n\nPlease subscribe " + addr + " to new AI skills, prompts, and build resources.\n\nThanks!");
+    var mailLink = document.createElement("a");
+    mailLink.href = "mailto:" + EMAIL + "?subject=" + subject + "&body=" + body;
+    document.body.appendChild(mailLink);
+    mailLink.click();
+    mailLink.remove();
+    showToast("Opening your mail app — just press send to subscribe");
+  });
+
   /* ================= Animation engine ================= */
   var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
 
   /* --- scroll reveal with sibling stagger --- */
-  var revealSel = ".sec-head,.sec-sub,.about-grid > *,.t-row,.focus,.proj,.skill-group,.stat,.filters,.contact-card,.foot-in";
+  var revealSel = ".sec-head,.sec-sub,.about-grid > *,.t-row,.focus,.proj,.skill-group,.stat,.filters,.contact-card,.foot-in,.res-card,.news-in > *,.search-row,.proof-line";
   var revealEls = Array.prototype.slice.call(document.querySelectorAll(revealSel));
   revealEls.forEach(function(el){
     var siblings = Array.prototype.filter.call(el.parentNode.children, function(c){
@@ -1637,7 +1864,7 @@
         });
       });
     }, {rootMargin: "-38% 0px -52% 0px"});
-    ["about","focus","projects","skills","contact"].forEach(function(id){
+    ["about","resources","focus","projects","skills","contact"].forEach(function(id){
       var s = document.getElementById(id);
       if (s) secIO.observe(s);
     });
@@ -1659,7 +1886,7 @@
 
     /* --- real 3D tilt + glare on every card --- */
     var tiltCards = Array.prototype.slice.call(
-      document.querySelectorAll(".id-card,.focus,.proj,.skill-group,.now-card"));
+      document.querySelectorAll(".id-card,.focus,.proj,.skill-group,.now-card,.res-card"));
     tiltCards.forEach(function(card){
       var maxTilt = card.classList.contains("id-card") ? 10 : 7;
       card.addEventListener("pointermove", function(e){
