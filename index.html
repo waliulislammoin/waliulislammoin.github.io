@@ -1,0 +1,637 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="MD Waliul Islam Muin — CSE graduate and MSc student at Green University of Bangladesh, based in Dhaka. Web tools, 3D experiences, and AI-assisted products." />
+<link rel="icon" href="data:," />
+<title>MD Waliul Islam Muin — Profile</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@1,6..72,500;1,6..72,600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f9f8; --surface:#ffffff; --surface-2:#eef5f3;
+    --ink:#0b2a2c; --ink-2:#3d5a5c; --ink-3:#6b8587;
+    --line:#d9e7e3; --teal:#0d7a74; --teal-deep:#095e59; --teal-soft:#dff2ee;
+    --amber:#e9a13b; --amber-soft:#fdf0da;
+    --shadow:0 18px 44px -22px rgba(9,94,89,.28);
+    --radius:20px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0a1a1c; --surface:#112527; --surface-2:#16302f;
+      --ink:#ecf6f3; --ink-2:#b9d2cd; --ink-3:#86a8a2;
+      --line:#23403e; --teal:#2fc4b2; --teal-deep:#7fe3d4; --teal-soft:#173b38;
+      --amber:#f2b65c; --amber-soft:#3a2d16;
+      --shadow:0 18px 44px -22px rgba(0,0,0,.7);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    line-height:1.6; -webkit-font-smoothing:antialiased;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+
+  /* ---------- top bar ---------- */
+  header.bar{
+    position:sticky;top:0;z-index:20;
+    background:color-mix(in srgb,var(--bg) 86%,transparent);
+    backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar-in{display:flex;align-items:center;gap:18px;min-height:62px}
+  .brand{font-weight:800;letter-spacing:-.02em;text-decoration:none;font-size:1.02rem;display:flex;align-items:center;gap:10px;padding:8px 0}
+  .brand .dot{width:10px;height:10px;border-radius:50%;background:var(--amber);flex:none;box-shadow:0 0 0 4px var(--amber-soft)}
+  nav.main{margin-left:auto;display:flex;gap:4px;align-items:center}
+  nav.main a{text-decoration:none;font-weight:600;font-size:.92rem;color:var(--ink-2);padding:10px 12px;border-radius:10px;min-height:40px;display:inline-flex;align-items:center}
+  nav.main a:hover{color:var(--teal-deep);background:var(--teal-soft)}
+  .bar .cta{
+    margin-left:8px;background:var(--teal);color:#fff;text-decoration:none;font-weight:700;font-size:.92rem;
+    padding:10px 18px;border-radius:999px;min-height:42px;display:inline-flex;align-items:center;
+  }
+  @media (prefers-color-scheme: dark){ .bar .cta{color:#06231f} }
+  .bar .cta:hover{background:var(--teal-deep)}
+  @media (max-width:640px){
+    nav.main{display:none}
+    .bar .cta{margin-left:auto;white-space:nowrap;padding:10px 16px}
+    .brand{white-space:nowrap;font-size:.98rem}
+    .bar-in{gap:10px}
+  }
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+  .hero::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:radial-gradient(var(--line) 1.4px,transparent 1.4px);
+    background-size:26px 26px;
+    -webkit-mask-image:linear-gradient(105deg,transparent 30%,#000 78%);
+            mask-image:linear-gradient(105deg,transparent 30%,#000 78%);
+    opacity:.85;
+  }
+  .hero-in{position:relative;display:grid;grid-template-columns:1.55fr .95fr;gap:44px;padding-top:64px;padding-bottom:56px;align-items:center}
+  .status{
+    display:inline-flex;align-items:center;gap:9px;background:var(--surface);border:1px solid var(--line);
+    border-radius:999px;padding:7px 15px 7px 11px;font-size:.86rem;font-weight:600;color:var(--ink-2);
+  }
+  .status .pulse{width:9px;height:9px;border-radius:50%;background:var(--teal);flex:none}
+  @media (prefers-reduced-motion: no-preference){
+    .status .pulse{animation:pulse 2.2s ease-in-out infinite}
+    @keyframes pulse{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--teal) 45%,transparent)}50%{box-shadow:0 0 0 7px transparent}}
+  }
+  h1{font-size:clamp(2.5rem,6.2vw,4.3rem);line-height:1.04;letter-spacing:-.035em;margin:22px 0 6px;font-weight:800}
+  h1 .accent{font-family:"Newsreader",Georgia,serif;font-style:italic;font-weight:600;color:var(--teal);letter-spacing:-.01em}
+  .role{font-size:clamp(1.05rem,2.4vw,1.3rem);font-weight:700;color:var(--ink-2);margin:10px 0 0}
+  .lede{font-size:1.06rem;color:var(--ink-2);max-width:36rem;margin:16px 0 0}
+  .lede strong{color:var(--ink)}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;min-height:48px;padding:12px 22px;border-radius:999px;
+    font-weight:700;font-size:.97rem;text-decoration:none;border:1px solid transparent;cursor:pointer;
+    font-family:inherit;transition:transform .15s ease,background .15s ease,border-color .15s ease;
+  }
+  .btn svg{width:18px;height:18px;flex:none}
+  .btn.primary{background:var(--teal);color:#fff}
+  @media (prefers-color-scheme: dark){ .btn.primary{color:#06231f} }
+  .btn.primary:hover{background:var(--teal-deep);transform:translateY(-1px)}
+  .btn.ghost{background:var(--surface);border-color:var(--line);color:var(--ink)}
+  .btn.ghost:hover{border-color:var(--teal);color:var(--teal-deep);transform:translateY(-1px)}
+  .hero-links{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:24px;font-size:.94rem}
+  .hero-links a{color:var(--ink-2);font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:7px;padding:6px 0;min-height:36px}
+  .hero-links a:hover{color:var(--teal-deep);text-decoration:underline;text-underline-offset:4px}
+  .hero-links svg{width:17px;height:17px}
+
+  /* identity card */
+  .id-card{
+    background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:28px;
+    box-shadow:var(--shadow);position:relative;
+  }
+  .id-card::after{content:"";position:absolute;left:28px;right:28px;top:0;height:5px;border-radius:0 0 6px 6px;background:linear-gradient(90deg,var(--teal),var(--amber))}
+  .monogram{
+    width:74px;height:74px;border-radius:22px;display:grid;place-items:center;
+    background:var(--teal-soft);color:var(--teal-deep);
+    font-family:"Newsreader",Georgia,serif;font-style:italic;font-weight:600;font-size:2rem;
+  }
+  .id-card h2{margin:18px 0 2px;font-size:1.32rem;letter-spacing:-.02em}
+  .id-card .sub{color:var(--ink-2);font-size:.95rem;margin:0}
+  .id-rows{margin:22px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+  .id-rows li{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--line);font-size:.93rem}
+  .id-rows li:last-child{border-bottom:0;padding-bottom:2px}
+  .id-rows .k{color:var(--ink-3);font-weight:600;flex:none}
+  .id-rows .v{font-weight:700;text-align:right}
+  .id-rows .v a{text-decoration:none;color:var(--teal-deep)}
+  .id-rows .v a:hover{text-decoration:underline;text-underline-offset:3px}
+
+  /* ---------- stats strip ---------- */
+  .stats{border-bottom:1px solid var(--line);background:var(--surface)}
+  .stats-in{display:grid;grid-template-columns:repeat(4,1fr)}
+  .stat{padding:26px 22px;border-left:1px solid var(--line)}
+  .stat:first-child{border-left:0;padding-left:0}
+  .stat .num{font-size:1.7rem;font-weight:800;letter-spacing:-.03em;line-height:1.1}
+  .stat .num em{font-family:"Newsreader",Georgia,serif;font-style:italic;color:var(--teal);font-weight:600}
+  .stat .lbl{color:var(--ink-2);font-size:.9rem;margin-top:4px}
+  @media (max-width:760px){
+    .stats-in{grid-template-columns:1fr 1fr}
+    .stat{padding:20px 16px}
+    .stat:nth-child(odd){border-left:0;padding-left:0}
+    .stat:nth-child(n+3){border-top:1px solid var(--line)}
+  }
+
+  /* ---------- sections ---------- */
+  section.block{padding:64px 0 8px}
+  .sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:8px}
+  .sec-head .no{font-family:"JetBrains Mono",monospace;font-size:.85rem;font-weight:600;color:var(--amber);flex:none}
+  .sec-head h2{font-size:clamp(1.6rem,3.6vw,2.15rem);letter-spacing:-.03em;margin:0;font-weight:800}
+  .sec-head h2 .accent{font-family:"Newsreader",Georgia,serif;font-style:italic;font-weight:600;color:var(--teal)}
+  .sec-sub{color:var(--ink-2);max-width:42rem;margin:6px 0 0 0}
+  @media (min-width:761px){ .sec-sub{margin-left:44px} }
+
+  .about-grid{display:grid;grid-template-columns:1.5fr .9fr;gap:40px;margin-top:28px}
+  .about-grid p{color:var(--ink-2);margin:0 0 16px;font-size:1.02rem}
+  .about-grid p strong{color:var(--ink)}
+  .now-card{background:var(--surface-2);border:1px solid var(--line);border-radius:var(--radius);padding:24px;height:fit-content}
+  .now-card h3{margin:0 0 14px;font-size:1rem;letter-spacing:-.01em}
+  .now-card ul{margin:0;padding:0;list-style:none}
+  .now-card li{position:relative;padding:0 0 12px 22px;color:var(--ink-2);font-size:.95rem}
+  .now-card li:last-child{padding-bottom:0}
+  .now-card li::before{content:"";position:absolute;left:2px;top:.52em;width:7px;height:7px;border-radius:50%;background:var(--amber)}
+  .now-card li strong{color:var(--ink)}
+
+  /* timeline */
+  .timeline{margin-top:30px;border-top:1px solid var(--line)}
+  .t-row{display:grid;grid-template-columns:190px 1fr;gap:26px;padding:24px 0;border-bottom:1px solid var(--line)}
+  .t-when{font-family:"JetBrains Mono",monospace;font-size:.86rem;font-weight:600;color:var(--teal-deep);padding-top:3px}
+  .t-what h3{margin:0;font-size:1.12rem;letter-spacing:-.015em}
+  .t-what .where{color:var(--ink-2);font-weight:600;font-size:.95rem;margin-top:2px}
+  .t-what p{color:var(--ink-2);margin:8px 0 0;max-width:44rem;font-size:.97rem}
+  .tag{display:inline-block;background:var(--amber-soft);color:var(--ink);border-radius:999px;padding:2px 11px;font-size:.8rem;font-weight:700;margin-left:8px;vertical-align:2px}
+  @media (max-width:640px){ .t-row{grid-template-columns:1fr;gap:6px} }
+
+  /* focus cards */
+  .focus-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+  .focus{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:border-color .15s ease,transform .15s ease}
+  .focus:hover{border-color:var(--teal);transform:translateY(-2px)}
+  .focus .icon{width:46px;height:46px;border-radius:14px;background:var(--teal-soft);color:var(--teal-deep);display:grid;place-items:center;margin-bottom:16px}
+  .focus .icon svg{width:23px;height:23px}
+  .focus h3{margin:0 0 8px;font-size:1.08rem;letter-spacing:-.015em}
+  .focus p{margin:0;color:var(--ink-2);font-size:.95rem}
+
+  /* projects */
+  .filters{display:flex;flex-wrap:wrap;gap:9px;margin-top:26px}
+  .chip{
+    min-height:42px;padding:9px 18px;border-radius:999px;border:1px solid var(--line);
+    background:var(--surface);color:var(--ink-2);font-family:inherit;font-weight:700;font-size:.92rem;cursor:pointer;
+  }
+  .chip:hover{border-color:var(--teal);color:var(--teal-deep)}
+  .chip[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+  @media (prefers-color-scheme: dark){ .chip[aria-pressed="true"]{color:#06231f} }
+  .proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:20px}
+  .proj{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;transition:border-color .15s ease,transform .15s ease}
+  .proj:hover{border-color:var(--teal);transform:translateY(-2px)}
+  .proj[hidden]{display:none}
+  .proj .cat{font-family:"JetBrains Mono",monospace;font-size:.76rem;font-weight:600;color:var(--teal-deep);letter-spacing:.04em}
+  .proj h3{margin:9px 0 8px;font-size:1.13rem;letter-spacing:-.015em}
+  .proj p{margin:0;color:var(--ink-2);font-size:.95rem;flex:1}
+  .proj .foot{margin-top:18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .proj .stack{font-size:.83rem;color:var(--ink-3);font-weight:600}
+  .proj .open{font-weight:700;font-size:.9rem;color:var(--teal-deep);text-decoration:none;display:inline-flex;align-items:center;gap:5px;padding:8px 2px;min-height:36px;flex:none}
+  .proj .open:hover{text-decoration:underline;text-underline-offset:4px}
+  .proj .open svg{width:15px;height:15px}
+
+  /* skills */
+  .skill-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+  .skill-group{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .skill-group h3{margin:0 0 15px;font-size:.98rem;letter-spacing:-.01em}
+  .pills{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+  .pills li{background:var(--surface-2);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.88rem;font-weight:600;color:var(--ink-2)}
+
+  /* contact */
+  .contact-card{
+    margin-top:30px;background:var(--teal-deep);border-radius:28px;padding:clamp(30px,5vw,52px);
+    color:#eafaf6;position:relative;overflow:hidden;
+  }
+  @media (prefers-color-scheme: dark){ .contact-card{background:#0e3532;color:#eafaf6} }
+  .contact-card::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:radial-gradient(rgba(255,255,255,.16) 1.4px,transparent 1.4px);
+    background-size:26px 26px;
+    -webkit-mask-image:linear-gradient(100deg,transparent 45%,#000 90%);
+            mask-image:linear-gradient(100deg,transparent 45%,#000 90%);
+  }
+  .contact-in{position:relative;display:grid;grid-template-columns:1.4fr .8fr;gap:36px;align-items:center}
+  .contact-card h2{margin:0;font-size:clamp(1.8rem,4.4vw,2.6rem);letter-spacing:-.03em;line-height:1.12}
+  .contact-card h2 .accent{font-family:"Newsreader",Georgia,serif;font-style:italic;font-weight:600;color:var(--amber)}
+  .contact-card p{color:#cdeae2;margin:14px 0 0;max-width:34rem}
+  .contact-actions{display:flex;flex-direction:column;gap:12px}
+  .contact-actions .btn{justify-content:center}
+  .btn.light{background:#fff;color:#095e59}
+  .btn.light:hover{background:var(--amber-soft);transform:translateY(-1px)}
+  .btn.outline{background:transparent;border-color:rgba(255,255,255,.45);color:#fff}
+  .btn.outline:hover{border-color:#fff;transform:translateY(-1px)}
+  .toast{
+    position:fixed;left:50%;bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    transform:translate(-50%,16px);background:var(--ink);color:var(--bg);
+    padding:12px 22px;border-radius:999px;font-weight:700;font-size:.92rem;
+    opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;z-index:50;
+    box-shadow:0 14px 34px -12px rgba(0,0,0,.4);max-width:calc(100vw - 32px);text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  footer{padding:44px 0 54px;color:var(--ink-3);font-size:.9rem}
+  .foot-in{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:26px}
+  footer a{color:var(--ink-2);font-weight:600;text-decoration:none;padding:6px 0;display:inline-block;min-height:32px}
+  footer a:hover{color:var(--teal-deep);text-decoration:underline;text-underline-offset:4px}
+  .foot-links{display:flex;gap:22px;flex-wrap:wrap}
+
+  @media (max-width:900px){
+    .hero-in{grid-template-columns:1fr;gap:36px;padding-top:46px;padding-bottom:44px}
+    .about-grid{grid-template-columns:1fr;gap:26px}
+    .focus-grid,.proj-grid,.skill-groups{grid-template-columns:1fr 1fr}
+    .contact-in{grid-template-columns:1fr}
+  }
+  @media (max-width:580px){
+    .focus-grid,.proj-grid,.skill-groups{grid-template-columns:1fr}
+    section.block{padding-top:48px}
+    .id-card{padding:24px}
+  }
+  @media print{
+    header.bar,.filters,.hero-actions,.contact-actions,.toast{display:none!important}
+    body{background:#fff}
+    .hero::before,.contact-card::before{display:none}
+    .contact-card{background:#fff;color:#000;border:1px solid #ccc}
+    .contact-card p{color:#333}
+  }
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="brand" href="#top"><span class="dot" aria-hidden="true"></span>Waliul Islam Muin</a>
+    <nav class="main" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="cta" href="mailto:waliulislammoin@gmail.com">Email me</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <span class="status"><span class="pulse" aria-hidden="true"></span>Open to funded MS · GA / TA / RA opportunities</span>
+        <h1>MD Waliul<br>Islam <span class="accent">Muin</span></h1>
+        <p class="role">Computer Science graduate · MSc student · Builder of web &amp; 3D tools</p>
+        <p class="lede">I’m a CSE graduate from <strong>Green University of Bangladesh</strong>, now pursuing my MSc there while building practical products — from a live CV maker to interactive 3D experiences. Based in <strong>Dhaka, Bangladesh</strong>, working in English and Bangla.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            See my work
+          </a>
+          <button class="btn ghost" type="button" id="copyEmailBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            Copy email
+          </button>
+          <button class="btn ghost" type="button" id="vcardBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5M12 15V3"/></svg>
+            Save contact
+          </button>
+        </div>
+        <div class="hero-links">
+          <a href="https://github.com/waliulislammoin" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>
+            github.com/waliulislammoin
+          </a>
+          <a href="https://x.com/waliul001" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.67l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64z"/></svg>
+            @waliul001
+          </a>
+          <a href="mailto:waliulislammoin@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            waliulislammoin@gmail.com
+          </a>
+        </div>
+      </div>
+
+      <aside class="id-card" aria-label="Profile summary">
+        <div class="monogram" aria-hidden="true">W</div>
+        <h2>MD Waliul Islam Muin</h2>
+        <p class="sub">Dhaka, Bangladesh</p>
+        <ul class="id-rows">
+          <li><span class="k">Degree</span><span class="v">BSc in CSE, 2025</span></li>
+          <li><span class="k">Now</span><span class="v">MSc student, Green University</span></li>
+          <li><span class="k">IELTS</span><span class="v">Band 7.0</span></li>
+          <li><span class="k">GitHub</span><span class="v"><a href="https://github.com/waliulislammoin" target="_blank" rel="noopener">waliulislammoin</a></span></li>
+          <li><span class="k">Web</span><span class="v">waliulislammoin.github.io</span></li>
+          <li><span class="k">Languages</span><span class="v">Bangla · English</span></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="wrap stats-in">
+      <div class="stat"><div class="num">2025</div><div class="lbl">BSc in CSE completed</div></div>
+      <div class="stat"><div class="num"><em>7.0</em></div><div class="lbl">IELTS overall band</div></div>
+      <div class="stat"><div class="num">MSc</div><div class="lbl">In progress, Green University</div></div>
+      <div class="stat"><div class="num">6<em>+</em></div><div class="lbl">Products &amp; tools shipped</div></div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="block" id="about">
+    <div class="wrap">
+      <div class="sec-head"><span class="no">01</span><h2>About <span class="accent">me</span></h2></div>
+      <div class="about-grid">
+        <div>
+          <p>I graduated with a <strong>BSc in Computer Science &amp; Engineering from Green University of Bangladesh</strong> in September 2025, and I’m continuing there as an <strong>MSc student</strong>. My IELTS band is <strong>7.0</strong>, and I’m actively looking for <strong>funded MS, Graduate Assistant, Teaching Assistant, or Research Assistant</strong> opportunities abroad where I can contribute to a lab while I study.</p>
+          <p>Outside coursework, I build things end to end. My CV maker runs live on the web and processes documents entirely in the browser. I’ve built real-time 3D experiences — a bus seat-booking cabin you can sit inside, a playable idle game — and study tools with thousands of practice questions. I care about products that are <strong>fast, honest about privacy, and usable on an ordinary phone</strong>.</p>
+          <p>I also write and publish online, work with AI-assisted workflows daily, and prepare for competitive ICT examinations in Bangladesh. The common thread: learn a system deeply, then turn it into something people can actually use.</p>
+        </div>
+        <div class="now-card">
+          <h3>Right now</h3>
+          <ul>
+            <li><strong>MSc studies</strong> at Green University of Bangladesh</li>
+            <li><strong>Seeking</strong> funded MS / GA / TA / RA positions abroad</li>
+            <li><strong>Building</strong> web tools, 3D scenes, and study products</li>
+            <li><strong>Writing</strong> and publishing content online</li>
+            <li><strong>Preparing</strong> for ICT-sector competitive exams</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="block" id="education">
+    <div class="wrap">
+      <div class="sec-head"><span class="no">02</span><h2>Education</h2></div>
+      <div class="timeline">
+        <div class="t-row">
+          <div class="t-when">2025 — Present</div>
+          <div class="t-what">
+            <h3>MSc <span class="tag">In progress</span></h3>
+            <div class="where">Green University of Bangladesh</div>
+            <p>Continuing postgraduate study after completing my bachelor’s at the same university, alongside product building and research-opportunity outreach.</p>
+          </div>
+        </div>
+        <div class="t-row">
+          <div class="t-when">Oct 2021 — Sep 2025</div>
+          <div class="t-what">
+            <h3>BSc in Computer Science &amp; Engineering</h3>
+            <div class="where">Green University of Bangladesh · Graduated</div>
+            <p>Four-year CSE degree covering programming, data structures, algorithms, databases, operating systems, computer networks, and software engineering.</p>
+          </div>
+        </div>
+        <div class="t-row">
+          <div class="t-when">English</div>
+          <div class="t-what">
+            <h3>IELTS — Overall Band 7.0</h3>
+            <div class="where">English-language proficiency for postgraduate study</div>
+            <p>Comfortable studying, writing, and presenting in English; native Bangla speaker.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOCUS -->
+  <section class="block" id="focus">
+    <div class="wrap">
+      <div class="sec-head"><span class="no">03</span><h2>What I <span class="accent">build</span></h2></div>
+      <p class="sec-sub">Three kinds of work I return to again and again — each one shipped, not just sketched.</p>
+      <div class="focus-grid">
+        <div class="focus">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+          <h3>Web products</h3>
+          <p>Useful browser tools with real users in mind — document processing, PDF generation, and privacy-first design where files never leave the device.</p>
+        </div>
+        <div class="focus">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></svg></div>
+          <h3>Interactive 3D</h3>
+          <p>Real-time Three.js scenes you can step into — seat-level camera views, playable game loops, and explainer visuals that make systems tangible.</p>
+        </div>
+        <div class="focus">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div>
+          <h3>Content &amp; study tools</h3>
+          <p>Publishing, SEO, and exam-preparation products — including a 2,277-question ICT quiz bank with explanations for competitive-exam candidates.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="block" id="projects">
+    <div class="wrap">
+      <div class="sec-head"><span class="no">04</span><h2>Selected <span class="accent">projects</span></h2></div>
+      <p class="sec-sub">A short list of things I’ve designed and shipped. Filter by kind:</p>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="chip" type="button" data-filter="web" aria-pressed="false">Web tools</button>
+        <button class="chip" type="button" data-filter="3d" aria-pressed="false">3D &amp; games</button>
+        <button class="chip" type="button" data-filter="study" aria-pressed="false">Study</button>
+      </div>
+      <div class="proj-grid" id="projGrid">
+        <article class="proj" data-cat="web">
+          <div class="cat">WEB TOOL · LIVE</div>
+          <h3>CV Maker Pro</h3>
+          <p>A browser-only CV builder with 60 layouts in 10 colours. Documents are read with on-device OCR and never stored on a server; finished CVs export straight to PDF.</p>
+          <div class="foot">
+            <span class="stack">JavaScript · OCR · Cloudflare</span>
+            <a class="open" href="https://cvmakerpro.pages.dev/" target="_blank" rel="noopener">Open
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </div>
+        </article>
+        <article class="proj" data-cat="3d">
+          <div class="cat">3D EXPERIENCE</div>
+          <h3>3D Bus Seat Booking</h3>
+          <p>A real-time 3D bus you can explore before booking: cabin and top views, a synced seat map, and a seat-level POV so you can check legroom and window view from your actual seat.</p>
+          <div class="foot"><span class="stack">Three.js · WebGL</span></div>
+        </article>
+        <article class="proj" data-cat="3d">
+          <div class="cat">GAME</div>
+          <h3>Sugarcane Harvest Idle</h3>
+          <p>A playable 3D idle-tycoon game: harvesters cut cane rows, loaders clear the pile bottleneck, and trucks pay out cash for blade, loader, and lane upgrades. Progress auto-saves.</p>
+          <div class="foot"><span class="stack">Three.js · Game design</span></div>
+        </article>
+        <article class="proj" data-cat="study">
+          <div class="cat">STUDY TOOL</div>
+          <h3>ICT Exam Quiz Bank</h3>
+          <p>An interactive MCQ practice system for Bangladesh Bank AD (ICT) aspirants — 2,277 questions, each with an explanation, organised for focused revision sessions.</p>
+          <div class="foot"><span class="stack">JavaScript · Content design</span></div>
+        </article>
+        <article class="proj" data-cat="web">
+          <div class="cat">ANDROID APP</div>
+          <h3>DailyCount</h3>
+          <p>A tiny offline Android app for recursive daily tasks: tap to check an item off for the day, with undo, a 6 AM reset, and lifetime counts per task. 21 KB, no account, no tracking.</p>
+          <div class="foot"><span class="stack">Android · Offline-first</span></div>
+        </article>
+        <article class="proj" data-cat="web">
+          <div class="cat">AI WORKFLOWS</div>
+          <h3>AI Skills Pack</h3>
+          <p>A curated, shareable pack of AI-assistant skills and workflows — collected, tested, and packaged so other builders can reuse them instead of starting from zero.</p>
+          <div class="foot"><span class="stack">AI tooling · Automation</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="block" id="skills">
+    <div class="wrap">
+      <div class="sec-head"><span class="no">05</span><h2>Skills</h2></div>
+      <div class="skill-groups">
+        <div class="skill-group">
+          <h3>Development</h3>
+          <ul class="pills">
+            <li>JavaScript</li><li>HTML &amp; CSS</li><li>Three.js / WebGL</li>
+            <li>Responsive design</li><li>Cloudflare Pages</li><li>Git &amp; GitHub</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>AI &amp; automation</h3>
+          <ul class="pills">
+            <li>AI-assisted development</li><li>n8n workflows</li><li>Chatbots</li>
+            <li>Browser OCR</li><li>Prompt design</li><li>Video tooling</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Content</h3>
+          <ul class="pills">
+            <li>Technical writing</li><li>SEO</li><li>Copywriting</li>
+            <li>Blogging</li><li>Short-form video</li><li>Poster design</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="block" id="contact" style="padding-bottom:8px">
+    <div class="wrap">
+      <div class="contact-card">
+        <div class="contact-in">
+          <div>
+            <h2>Let’s build — or research — <span class="accent">something real.</span></h2>
+            <p>I’m especially glad to hear from professors and labs with funded MS, GA, TA, or RA openings, and from anyone who wants a web tool or 3D experience built properly. Email is the fastest way to reach me.</p>
+          </div>
+          <div class="contact-actions">
+            <a class="btn light" href="mailto:waliulislammoin@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+              waliulislammoin@gmail.com
+            </a>
+            <a class="btn outline" href="https://github.com/waliulislammoin" target="_blank" rel="noopener">GitHub — waliulislammoin</a>
+            <a class="btn outline" href="https://x.com/waliul001" target="_blank" rel="noopener">X — @waliul001</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <div>© <span id="year">2026</span> MD Waliul Islam Muin · Dhaka, Bangladesh</div>
+    <div class="foot-links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="https://github.com/waliulislammoin" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:waliulislammoin@gmail.com">Email</a>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var EMAIL = "waliulislammoin@gmail.com";
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2600);
+  }
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  /* Copy email, with a fallback for older browsers */
+  document.getElementById("copyEmailBtn").addEventListener("click", function(){
+    function done(){ showToast("Email copied — " + EMAIL); }
+    function fallback(){
+      var ta = document.createElement("textarea");
+      ta.value = EMAIL;
+      ta.setAttribute("readonly","");
+      ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); done(); }
+      catch(e){ showToast(EMAIL); }
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(EMAIL).then(done, fallback);
+    } else { fallback(); }
+  });
+
+  /* Download a vCard so visitors can save the contact in one tap */
+  document.getElementById("vcardBtn").addEventListener("click", function(){
+    var vcf = [
+      "BEGIN:VCARD",
+      "VERSION:3.0",
+      "FN:MD Waliul Islam Muin",
+      "N:Muin;Waliul Islam;;MD;",
+      "TITLE:CSE Graduate & MSc Student, Green University of Bangladesh",
+      "EMAIL;TYPE=INTERNET:" + EMAIL,
+      "URL:https://waliulislammoin.github.io",
+      "URL:https://github.com/waliulislammoin",
+      "ADR;TYPE=HOME:;;Dhaka;;;Bangladesh",
+      "NOTE:BSc in CSE (2025), MSc student at Green University of Bangladesh. IELTS band 7.0. Open to funded MS / GA / TA / RA opportunities.",
+      "END:VCARD"
+    ].join("\r\n");
+    var blob = new Blob([vcf], {type:"text/vcard;charset=utf-8"});
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = "waliul-islam-muin.vcf";
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(function(){ URL.revokeObjectURL(url); }, 1500);
+    showToast("Contact card downloaded");
+  });
+
+  /* Project filter */
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip[data-filter]"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#projGrid .proj"));
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      var f = chip.getAttribute("data-filter");
+      chips.forEach(function(c){ c.setAttribute("aria-pressed", c === chip ? "true" : "false"); });
+      cards.forEach(function(card){
+        card.hidden = !(f === "all" || card.getAttribute("data-cat") === f);
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
